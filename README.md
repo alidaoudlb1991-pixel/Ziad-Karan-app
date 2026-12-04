@@ -4,9 +4,9 @@
 
 Android app to track car and motorcycle maintenance. Works offline, no account, your data stays on your phone. No ads, no tracking.
 
-- Version: 0.3.1
+- Version: 0.3.2
 - Developer: المهندس علي داؤد
-- File: `karaj-v0.3.1-ziad-arm64-v8a.apk` (arm64-v8a, for most phones since about 2017, including Samsung S-series)
+- File: `karaj-v0.3.2-ziad-arm64-v8a.apk` (arm64-v8a, for most phones since about 2017, including Samsung S-series)
 
 ## التثبيت / Install
 1. Open the Releases page and download the .apk file.
